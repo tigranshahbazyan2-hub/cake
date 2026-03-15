@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gata & Gold | Premium Armenian Confectionery</title>
+    <meta name="description" content="Luxurious Armenian pastries, cakes, and chocolates. Experience the authentic taste of tradition.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">GATA & GOLD</div>
+        <nav class="nav-links">
+            <a href="#hero">Տուն / Home</a>
+            <a href="#products">Տեսականի / Products</a>
+            <a href="#heritage">Ավանդույթ / Heritage</a>
+            <a href="#contact">Կապ / Contact</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1 class="fade-in-up">Artisanal Armenian Confectionery</h1>
+                <p class="fade-in-up delay-1">Where ancient traditions meet modern luxury.</p>
+                <a href="#products" class="cta-button fade-in-up delay-2">Explore the Collection</a>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <section id="products" class="products-section">
+            <h2 class="section-title">Our Masterpieces</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/gata_pastry_1773322834752.png" alt="Royal Gata" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <h3>Royal Gata</h3>
+                        <p>Traditional Armenian sweetbread with a rich, buttery khoriz filling. Baked to golden perfection.</p>
+                        <span class="price">From 5,000 ֏</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/pakhlava_1773323046884.png" alt="Walnut Pakhlava" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <h3>Walnut Pakhlava</h3>
+                        <p>Layers of paper-thin pastry, crushed walnuts, and aromatic spiced honey syrup.</p>
+                        <span class="price">From 7,500 ֏</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/custom_cake_1773323336817.png" alt="Custom Celebration Cake" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <h3>Celebration Cakes</h3>
+                        <p>Bespoke custom cakes crafted for your most memorable occasions. Elegant and delicious.</p>
+                        <span class="price">Custom Pricing</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/artisan_chocolates_1773323356077.png" alt="Artisan Chocolates" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <h3>Artisan Chocolates</h3>
+                        <p>Hand-tempered chocolates infused with local flavors like apricot, pomegranate, and cognac.</p>
+                        <span class="price">From 3,000 ֏</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="heritage" class="heritage-section">
+            <div class="heritage-content">
+                <h2 class="section-title">A Taste of Tradition</h2>
+                <div class="heritage-text">
+                    <p>At Gata & Gold, we honor the rich culinary heritage of Armenia. Our recipes have been passed down through generations, yet we embrace modern techniques to elevate every bite.</p>
+                    <p>We source the finest local ingredients—sun-ripened apricots, pure mountain honey, and rich walnuts—to create confections that are not merely desserts, but experiences.</p>
+                </div>
+            </div>
+            <div class="heritage-image">
+                <img src="assets/heritage_baker_1773323411138.png" alt="Artisan baker" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2 class="section-title">Place an Order</h2>
+            <div class="contact-container glass-panel">
+                <form class="order-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email or Phone</label>
+                        <input type="text" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="inquiry">Your Inquiry</label>
+                        <textarea id="inquiry" rows="4" required placeholder="Tell us what you are looking for..."></textarea>
+                    </div>
+                    <button type="submit" class="cta-button primary">Send Request</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Visit Us</h3>
+                    <p>Yerevan, Armenia</p>
+                    <p>info@gataandgold.am</p>
+                    <p>+374 10 123456</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Gata & Gold. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
